@@ -1,0 +1,100 @@
+{
+ "groups": [
+  {
+   "name": "Start",
+   "pages": [
+    {
+     "slug": "home",
+     "title": "Home"
+    },
+    {
+     "slug": "installation",
+     "title": "Installation"
+    },
+    {
+     "slug": "getting-started",
+     "title": "Getting Started"
+    }
+   ]
+  },
+  {
+   "name": "Features",
+   "pages": [
+    {
+     "slug": "passports-immigration",
+     "title": "Passports & Immigration"
+    },
+    {
+     "slug": "security-screening",
+     "title": "Security Screening"
+    },
+    {
+     "slug": "store-security",
+     "title": "Store Security & Intrusion"
+    },
+    {
+     "slug": "civil-defence",
+     "title": "Civil Defence"
+    },
+    {
+     "slug": "evacuation",
+     "title": "Maritime & Air Evacuation"
+    },
+    {
+     "slug": "crowd-control",
+     "title": "Crowd Control & Perimeter Security"
+    },
+    {
+     "slug": "signs",
+     "title": "Signs"
+    },
+    {
+     "slug": "power",
+     "title": "Power (Forge Energy)"
+    }
+   ]
+  },
+  {
+   "name": "Reference",
+   "pages": [
+    {
+     "slug": "components",
+     "title": "Components"
+    },
+    {
+     "slug": "commands",
+     "title": "Commands"
+    },
+    {
+     "slug": "configuration",
+     "title": "Configuration"
+    },
+    {
+     "slug": "compatibility",
+     "title": "Compatibility"
+    }
+   ]
+  },
+  {
+   "name": "Help",
+   "pages": [
+    {
+     "slug": "faq",
+     "title": "FAQ"
+    },
+    {
+     "slug": "support",
+     "title": "Support"
+    },
+    {
+     "slug": "changelog",
+     "title": "Changelog"
+    },
+    {
+     "slug": "license",
+     "title": "License"
+    }
+   ]
+  }
+ ]
+}
